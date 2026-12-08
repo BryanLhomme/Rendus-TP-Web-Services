@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Pas obligatoire : un "mvn install" ici build et teste les 4 projets d un coup.
+         Chaque projet peut quand meme se builder tout seul. -->
+    <groupId>fr.ynov.shop</groupId>
+    <artifactId>tp-grpc</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>shop-proto</module>
+        <module>catalog-service</module>
+        <module>inventory-service</module>
+        <module>order-service</module>
+    </modules>
+</project>
